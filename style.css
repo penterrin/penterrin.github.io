@@ -5,7 +5,7 @@
   --line: #505054;       /* hairlines between rows */
   --ink: #ebe9e6;        /* main text */
   --dim: #b5b3b8;        /* secondary text */
-  --select: #ff9f2e;     /* selection orange: interactive states only */
+  --select: #bf9bff;     /* selection violet: interactive states only */
 
   --gutter: clamp(1.25rem, 4vw, 3rem);
   --max: 1280px;
@@ -131,7 +131,7 @@ a:hover { color: var(--select); }
 }
 .button:hover {
   color: var(--panel);
-  background: #ffb35c;
+  background: #d2b8ff;
 }
 
 /* ---------- Hero viewport (wireframe / lit comparison) ---------- */

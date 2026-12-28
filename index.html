@@ -1,85 +1,290 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Your Name - CV</title>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <!-- Link to external CSS file -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laura Gallego Fernández | Technical Artist</title>
+  <meta name="description" content="Laura Gallego Fernández, technical artist and graphics programmer in Madrid. Game-ready 3D props, HLSL and GLSL shaders, C++ rendering.">
+  <meta property="og:title" content="Laura Gallego Fernández | Technical Artist">
+  <meta property="og:description" content="Game-ready 3D props, shaders and C++ rendering.">
+  <meta property="og:image" content="https://cdnb.artstation.com/p/assets/images/images/083/622/607/large/laura-gallego-penterrin-renders-01.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#2e2e31">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#work">Skip to work</a>
 
-<header>
-    <h1>Penterrin</h1>
-    <p> Programmer | Game Developer | 3D Artist | Designer</p>
-</header>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead__top">
+        <h1 class="name">Laura Gallego Fernández</h1>
+        <nav class="nav" aria-label="Sections">
+          <ul>
+            <li><a href="#work">3D work</a></li>
+            <li><a href="#code">Code</a></li>
+            <li><a href="#games">Games</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="intro">Technical artist and graphics programmer. I model and texture game-ready props, and I write the shaders and C++ that render them.</p>
+      <p class="status">Available now for full-time roles or internships in Madrid, remote or abroad.</p>
 
-<div class="container">
-
-    <!-- Contact Information Section -->
-    <div class="section contact-info">
-        <h2>Contact Information</h2>
-        <p><span>Email:</span> penterrin@gmail.com</p>
-        <p><span>Phone:</span> 7</p>
-        <p><span>Website:</span> <a href="https://yourwebsite.com">yourwebsite.com</a></p>
-        <p><span>GitHub:</span> <a href="https://github.com/penterrin">github.com/penterrin</a></p>
+      <div class="viewport" id="compare">
+        <img class="lit" src="https://cdnb.artstation.com/p/assets/images/images/083/622/607/large/laura-gallego-penterrin-renders-01.jpg" alt="Three M18 smoke grenades, textured and lit, on a dark studio backdrop" width="1920" height="1080">
+        <img class="wire" src="https://cdna.artstation.com/p/assets/images/images/083/622/608/large/laura-gallego-penterrin-renders-01-001.jpg" alt="The same three grenades shown as a wireframe" width="1920" height="1080">
+        <span class="viewport__mode viewport__mode--wire">Wireframe</span>
+        <span class="viewport__mode viewport__mode--lit">Lit</span>
+        <input type="range" min="0" max="100" value="50" step="1" aria-label="Move the divider between the wireframe and the lit render">
+        <div class="viewport__divider">
+          <span class="viewport__handle" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none" stroke="#ff9f2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5 2 10l5 5M13 5l5 5-5 5"/></svg>
+          </span>
+        </div>
+      </div>
+      <p class="viewport-caption">M18 Grenade. Drag across the image to compare the wireframe with the final render.</p>
     </div>
+  </header>
 
-    <!-- Skills Section -->
-    <div class="section skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML, CSS, JavaScript</li>
-            <li>Unreal, Unity</li>
-            <li>3Ds Max, Blender</li>
-            <li>Procreate, Photoshop</li>
-            <li>Version control (Git)</li>
+  <main class="wrap">
+
+    <section class="section section--full" id="work" aria-labelledby="work-title">
+      <div class="section__head">
+        <h2 id="work-title">3D work</h2>
+        <p>Modelled in 3ds Max, textured in Substance 3D Painter, rendered in Marmoset Toolbag. More on <a href="https://www.artstation.com/penterrin">ArtStation</a>.</p>
+      </div>
+      <div class="section__body">
+        <ul class="work">
+          <li class="piece" data-mode="lit">
+            <a class="piece__frame" href="https://www.artstation.com/artwork/98OkmW" aria-label="Miner's Lamp on ArtStation">
+              <img class="lit" src="https://cdnb.artstation.com/p/assets/images/images/085/498/993/large/laura-gallego-penterrin-render-camera-3.jpg" alt="Close-up of a worn metal miner's lamp with a brass ring and glass" loading="lazy" width="1920" height="1080">
+              <img class="wire" src="https://cdnb.artstation.com/p/assets/images/images/085/498/991/large/laura-gallego-penterrin-render-camera-2.jpg" alt="Wireframe of the miner's lamp" loading="lazy" width="1920" height="1080">
+            </a>
+            <div class="piece__bar">
+              <h3>Miner's Lamp</h3>
+              <div class="modes" role="group" aria-label="View mode for Miner's Lamp">
+                <button type="button" data-set="lit" aria-pressed="true">Lit</button>
+                <button type="button" data-set="wire" aria-pressed="false">Wireframe</button>
+              </div>
+            </div>
+            <p>Game-ready prop made following a full production workflow.</p>
+            <p class="tools">3ds Max, Substance 3D Painter, Photoshop, Marmoset Toolbag</p>
+          </li>
+
+          <li class="piece" data-mode="lit">
+            <a class="piece__frame" href="https://www.artstation.com/artwork/4NR3K8" aria-label="M18 Grenade on ArtStation">
+              <img class="lit" src="https://cdna.artstation.com/p/assets/images/images/083/622/610/large/laura-gallego-penterrin-renders-02.jpg" alt="Close-up of the tops of two red M18 smoke grenades with worn paint" loading="lazy" width="1920" height="1080">
+              <img class="wire" src="https://cdnb.artstation.com/p/assets/images/images/083/622/613/large/laura-gallego-penterrin-renders-02-001.jpg" alt="Wireframe of the same close-up" loading="lazy" width="1920" height="1080">
+            </a>
+            <div class="piece__bar">
+              <h3>M18 Grenade</h3>
+              <div class="modes" role="group" aria-label="View mode for M18 Grenade">
+                <button type="button" data-set="lit" aria-pressed="true">Lit</button>
+                <button type="button" data-set="wire" aria-pressed="false">Wireframe</button>
+              </div>
+            </div>
+            <p>Red smoke variant, aged as if it had sat forgotten on a shelf.</p>
+            <p class="tools">3ds Max, Substance 3D Painter, Photoshop, Marmoset Toolbag</p>
+          </li>
+
+          <li class="piece" data-mode="lit">
+            <a class="piece__frame" href="https://www.artstation.com/artwork/RKK91E" aria-label="Toxic Barrels on ArtStation">
+              <img class="lit" src="https://cdnb.artstation.com/p/assets/images/images/080/897/429/large/laura-gallego-penterrin-untitled-viewport-008.jpg" alt="A green and a pink hazard barrel on a wooden pallet" loading="lazy" width="1920" height="1080">
+              <img class="wire" src="https://cdna.artstation.com/p/assets/images/images/080/897/412/large/laura-gallego-penterrin-untitled-viewport-016.jpg" alt="Wireframe of the barrels and pallet" loading="lazy" width="1920" height="1080">
+            </a>
+            <div class="piece__bar">
+              <h3>Toxic Barrels</h3>
+              <div class="modes" role="group" aria-label="View mode for Toxic Barrels">
+                <button type="button" data-set="lit" aria-pressed="true">Lit</button>
+                <button type="button" data-set="wire" aria-pressed="false">Wireframe</button>
+              </div>
+            </div>
+            <p>Hazard barrels and pallet prop set.</p>
+          </li>
+
+          <li class="piece" data-mode="lit">
+            <a class="piece__frame" href="https://www.artstation.com/artwork/V2JvmP" aria-label="Batman's Beetle on ArtStation">
+              <img class="lit" src="https://cdnb.artstation.com/p/assets/images/images/080/329/491/large/laura-gallego-fernandez-penterrin-untitled-013.jpg" alt="Rear view of a black classic Beetle car in a foggy studio light" loading="lazy" width="1920" height="1080">
+            </a>
+            <div class="piece__bar">
+              <h3>Batman's Beetle</h3>
+            </div>
+            <p>Classic car modelled in 3ds Max, textured in Substance 3D Painter and rendered in Marmoset Toolbag.</p>
+            <p class="tools">3ds Max, Substance 3D Painter, Marmoset Toolbag</p>
+          </li>
         </ul>
-    </div>
+      </div>
+    </section>
 
-    <!-- Experience Section -->
-    <div class="section experience">
-        <h2>Professional Experience</h2>
-        <div class="experience-item">
-            <h3>Software Engineer</h3>
-            <p><strong>Company Name</strong> - Jan 2020 - Present</p>
-            <ul>
-                <li>Developed and maintained web applications using JavaScript, React, and Node.js.</li>
-                <li>Collaborated with cross-functional teams to improve user experience and application performance.</li>
-                <li>Implemented RESTful APIs and integrated third-party services.</li>
-            </ul>
-        </div>
-        <div class="experience-item">
-            <h3>Frontend Developer Intern</h3>
-            <p><strong>Company Name</strong> - Jun 2018 - Dec 2019</p>
-            <ul>
-                <li>Assisted in building and designing user interfaces for the company's products.</li>
-                <li>Optimized web pages for speed and performance.</li>
-                <li>Contributed to website redesigns and new feature rollouts.</li>
-            </ul>
-        </div>
-    </div>
+    <section class="section" id="code" aria-labelledby="code-title">
+      <div class="section__head">
+        <h2 id="code-title">Code and shaders</h2>
+        <p>Source and write-ups on <a href="https://github.com/penterrin">GitHub</a>.</p>
+      </div>
+      <div class="section__body">
+        <ul class="rows">
+          <li class="row">
+            <h3><a href="https://github.com/penterrin/unity-shader-lab">Unity Shader Lab</a></h3>
+            <div>
+              <p>Shaders written by hand in HLSL/ShaderLab: toon lighting with an inverted-hull outline, fresnel hologram, screen-space refraction with chromatic aberration, stencil portals and vertex waves.</p>
+              <p class="meta">HLSL, ShaderLab, Shader Graph, Unity</p>
+            </div>
+          </li>
+          <li class="row">
+            <h3><a href="https://github.com/penterrin/ue5-street-environment">UE5 Street Environment</a></h3>
+            <div>
+              <p>A street scene built around one parameterised master material and its instances, with surface blending and emissive materials for the night lighting.</p>
+              <p class="meta">Unreal Engine 5, material editor, Sequencer</p>
+            </div>
+          </li>
+          <li class="row">
+            <h3><a href="https://github.com/penterrin/opengl-scene-renderer">OpenGL Scene Renderer</a></h3>
+            <div>
+              <p>A real-time renderer with a scene graph, heightmap terrain displaced in the vertex shader, skybox, Phong lighting, ordered transparency and framebuffer post-processing.</p>
+              <p class="meta">C++, OpenGL 3.3, GLSL, Assimp</p>
+            </div>
+          </li>
+          <li class="row">
+            <h3><a href="https://github.com/penterrin/cpp-multithreaded-http-server">Multithreaded HTTP Server</a></h3>
+            <div>
+              <p>Made a course HTTP server concurrent: a thread pool returning futures, mutex-guarded connection state, and a dedicated worker thread for Lua scripts.</p>
+              <p class="meta">C++, std::thread, Lua, SQLite</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-    <!-- Education Section -->
-    <div class="section education">
-        <h2>Education</h2>
-        <div class="education-item">
-            <h3>Computer Science, B.Sc.</h3>
-            <p><strong>University Name</strong> - Graduated May 2020</p>
-            <ul>
-                <li>Relevant coursework: Algorithms, Data Structures, Web Development, Database Management</li>
-                <li>GPA: 3.8/4.0</li>
-            </ul>
-        </div>
-    </div>
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="section__head">
+        <h2 id="games-title">Games</h2>
+        <p>Team projects from my degree.</p>
+      </div>
+      <div class="section__body">
+        <ul class="rows">
+          <li class="row">
+            <h3>Catfishing</h3>
+            <div>
+              <p>My degree thesis. I made most of the 3D art and wrote the HLSL shaders for the real-time water, then presented the shader art direction at the Match in Games industry event.</p>
+              <p class="meta">3D art, HLSL water shaders</p>
+            </div>
+          </li>
+          <li class="row">
+            <h3><a href="https://ragdoll-games.itch.io/meowdventures">Meowdventures</a></h3>
+            <div>
+              <p>A 2D adventure with platforming and turn-based battles. I programmed the battle state machine, dialogue, inventory and save system. <a href="https://github.com/penterrin/Meowdventures">Source code</a>.</p>
+              <p class="meta">Programming, Unity, C#</p>
+            </div>
+          </li>
+          <li class="row">
+            <h3><a href="https://palamteproject.itch.io/zyberload">Zyberload</a></h3>
+            <div>
+              <p>A neon cyberpunk platformer playable in the browser.</p>
+              <p class="meta">Programming</p>
+            </div>
+          </li>
+          <li class="row">
+            <h3>Train 13</h3>
+            <div>
+              <p>I programmed the gameplay.</p>
+              <p class="meta">Programming</p>
+            </div>
+          </li>
+          <li class="row">
+            <h3>Haunted Haulers</h3>
+            <div>
+              <p>I made the game's 3D art.</p>
+              <p class="meta">3D art</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-</div>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section__head">
+        <h2 id="about-title">About</h2>
+      </div>
+      <div class="section__body">
+        <ul class="rows">
+          <li class="row">
+            <h3>3D Technical Artist intern at Tierra Audio</h3>
+            <div>
+              <p>Built 3D models and integrated them into Unity for production, and optimised real-time materials to fit performance budgets, working remotely with artists and programmers.</p>
+              <p class="meta">Remote, 2025</p>
+            </div>
+          </li>
+          <li class="row">
+            <h3>Game Design and Development, UDIT Madrid</h3>
+            <div>
+              <p>Bachelor's degree where I took both the Programming and the Art specialisations.</p>
+              <p class="meta">2022 to 2026</p>
+            </div>
+          </li>
+        </ul>
+        <dl class="facts">
+          <div>
+            <dt>Awards</dt>
+            <dd>1st place, Casa Valonia Hackathon 2023. 5th place, HackForGood. I programmed both projects.</dd>
+          </div>
+          <div>
+            <dt>Languages</dt>
+            <dd>Spanish, native. English, C1 Cambridge certificate. German, basic.</dd>
+          </div>
+          <div>
+            <dt>Tools</dt>
+            <dd>Blender, 3ds Max, ZBrush, Substance 3D Painter, Marmoset Toolbag, Photoshop, Unreal Engine 5, Unity, C++, C#, HLSL, GLSL, Git.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-<footer>
-    <p>&copy; 2024 Your Name. All rights reserved.</p>
-</footer>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="section__head">
+        <h2 id="contact-title">Contact</h2>
+        <p>Based in Madrid. Happy to relocate.</p>
+      </div>
+      <div class="section__body">
+        <a class="email" href="mailto:penterrin@gmail.com">penterrin@gmail.com</a>
+        <ul class="links">
+          <li><a href="https://es.linkedin.com/in/laura-gallego-fernandez">LinkedIn</a></li>
+          <li><a href="https://www.artstation.com/penterrin">ArtStation</a></li>
+          <li><a href="https://github.com/penterrin">GitHub</a></li>
+          <li><a href="https://penterrin.itch.io/">itch.io</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
+  <footer class="footer wrap">
+    <p>© 2026 Laura Gallego Fernández</p>
+  </footer>
+
+  <script>
+    // Hero comparison: the range input drives the divider position (CSS variable --x).
+    const compare = document.getElementById("compare");
+    const range = compare.querySelector("input[type=range]");
+    const setDivider = () => compare.style.setProperty("--x", range.value + "%");
+    range.addEventListener("input", setDivider);
+    setDivider();
+
+    // Per-piece view mode toggle (Lit / Wireframe).
+    document.querySelectorAll(".piece .modes").forEach((group) => {
+      const piece = group.closest(".piece");
+      group.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-set]");
+        if (!button) return;
+        piece.dataset.mode = button.dataset.set;
+        group.querySelectorAll("button").forEach((b) => {
+          b.setAttribute("aria-pressed", String(b === button));
+        });
+      });
+    });
+  </script>
 </body>
 </html>

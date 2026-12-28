@@ -111,6 +111,29 @@ a:hover { color: var(--select); }
   font-size: 0.9375rem;
 }
 
+/* CV download: one primary button plus a plain link to the second version. */
+.cv {
+  margin: 1.1rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  font-size: 0.9375rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.55rem 1.1rem;
+  background: var(--select);
+  color: var(--panel);
+  font-weight: 700;
+  text-decoration: none;
+}
+.button:hover {
+  color: var(--panel);
+  background: #ffb35c;
+}
+
 /* ---------- Hero viewport (wireframe / lit comparison) ---------- */
 .viewport {
   position: relative;
